@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Suika Game Clone</title>
+  <script type="module" crossorigin src="/assets/index-JcMas2GM.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-cVvxPQVP.css">
+</head>
+
+<body>
+  <div id="game-container">
+    <div id="ui-layer">
+      <div class="score-board">
+        <h2>Stage <span id="stage-number">1</span></h2>
+        <p id="score">0</p>
+        <div id="mission-text" style="font-size: 0.8rem; margin-top: 5px; color: #ff5e5e; font-weight: bold;"></div>
+      </div>
+      <button id="sound-toggle" class="sound-btn">🔇</button>
+      <div class="next-fruit">
+        <h2>Next</h2>
+        <div id="next-fruit-display"></div>
+      </div>
+    </div>
+    <div id="canvas-container"></div>
+
+    <div id="game-over-screen" class="hidden">
+      <h1 id="end-title">GAME OVER</h1>
+      <p>Your Score: <span id="final-score">0</span></p>
+      <p id="end-reason" style="font-size: 1.2rem; margin-bottom: 20px;"></p>
+      <button id="restart-btn">Try Again</button>
+    </div>
+
+    <div id="stage-clear-screen" class="hidden overlay-screen">
+      <h1>STAGE CLEAR!</h1>
+      <p>Target Reached!</p>
+      <button id="next-stage-btn">Next Stage</button>
+    </div>
+  </div>
+</body>
+
+</html>
